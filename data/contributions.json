@@ -1,9 +1,9 @@
 {
  "user": "mdyounus-git",
  "fetched": "2026-11-29",
- "total": 1145,
- "longest_streak": 43,
- "current_streak": 43,
+ "total": 1151,
+ "longest_streak": 44,
+ "current_streak": 44,
  "best_day": {
   "date": "2026-09-20",
   "level": 4,
@@ -22,7 +22,7 @@
   "2026-08": 0,
   "2026-09": 451,
   "2026-10": 355,
-  "2026-11": 320
+  "2026-11": 326
  },
  "days": [
   {
@@ -1847,8 +1847,8 @@
   },
   {
    "date": "2026-11-29",
-   "level": 0,
-   "count": 0
+   "level": 1,
+   "count": 6
   }
  ]
 }
